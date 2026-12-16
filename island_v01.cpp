@@ -30,6 +30,7 @@ int main() {
     } else if (choice == 3) {
     	//energy =energy + 20;
     	//test commend
+    	//commit test
         energy += 20; 
         if (energy > 100) energy = 100;
         cout << "You rested.\n";
