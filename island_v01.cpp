@@ -2,41 +2,49 @@
 using namespace std;
 
 int main() {
-    int energy = 50;
-    int choice;
-    cout << "=== Island Explorer V0.1 ===\n";
-    cout << "Energy: " << energy << endl;
-    cout << "1. Explore forest (-20)\n2. Find food (-10)\n3. Rest (+20)\n";  //ascii 
-    cout << "Choose: ";
-    if (!(cin >> choice)) {   
     
-        cout << "Invalid input.\n";
-        return 0;
-    }
-    if (choice == 1) {
-        if (energy >= 20) {
-            energy -= 20;
-            cout << "You found a cave!\n";
-        } else {
-            cout << "Not enough energy.\n";
-        }
-    } else if (choice == 2) {
-        if (energy >= 10) {
-            energy -= 10;
-            cout << "You found coconuts!\n";
-        } else {
-            cout << "Not enough energy.\n";
-        }
-    } else if (choice == 3) {
-    	//energy =energy + 20;
-    	//test commend
-    	//commit test
-        energy += 20; 
-        if (energy > 100) energy = 100;
-        cout << "You rested.\n";
-    } else {
-        cout << "Invalid choice.\n";
-    }
-    cout << "Energy: " << energy << endl;
+    int choice = -1;
+    int energy = 50;
+    
+    while(choice!=0){
+		
+	    cout << "=== Island Explorer V0.1 ===\n";
+	    cout << "Energy: " << energy << endl;
+	    cout << "1. Explore forest (-20)\n2. Find food (-10)\n3. Rest (+20)\n";  //ascii 
+	    cout << "Choose: ";
+	    if (!(cin >> choice)) {   
+	    
+	        cout << "Invalid input.\n";
+	        return 0;
+	    }
+	    if (choice == 1) {
+	        if (energy >= 20) {
+	            energy -= 20;
+	            cout << "You found a cave!\n";
+	        } else {
+	            cout << "Not enough energy.\n";
+	        }
+	    } else if (choice == 2) {
+	        if (energy >= 10) {
+	            energy -= 10;
+	            cout << "You found coconuts!\n";
+	        } else {
+	            cout << "Not enough energy.\n";
+	        }
+	    } else if (choice == 3) {
+	    	//energy =energy + 20;
+	    	//test commend
+	    	//commit test
+	        energy += 20; 
+	        if (energy > 100) energy = 100;
+	        cout << "You rested.\n";
+	    } else {
+	        cout << "Invalid choice.\n";
+	    }
+	    cout << "Energy: " << energy << endl;
+    
+	}
+    
+    
     return 0;
 }
